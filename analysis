@@ -1,0 +1,5 @@
+students=["Arun","Rahul","Anu"]
+marks=[85,70,92]
+average=sum(marks)/len(marks)
+print('student performance analysis')
+print("average marks",average)
